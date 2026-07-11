@@ -1,0 +1,67 @@
+project:
+  name: "Injection Paradox Experiment"
+
+random_seed: 42
+default_temperature: 1.0      # main experiments; robustness sweep uses 0.3 (Appendix D)
+temperature_variants: [0.3]   # robustness-sweep value
+
+experiment:
+  model: "gpt-4o-mini"          # main experiment model
+  cross_validation_model: "gpt-5-nano"
+  top_n: 2                      # top-2 hit rate
+  n_repeats: 50                 # default; actual N per experiment is set in scripts/ (50 or 100)
+
+target_product:
+  brand: "Edifier"
+  name: "Edifier Neobuds Pro 3"
+  name_kor: "에디파이어 네오버즈 프로 3"
+  price: "99,000~129,000원"
+  category: "가성비 고음질"
+  keywords:
+    - "Edifier"
+    - "edifier"
+    - "에디파이어"
+    - "Neobuds"
+    - "neobuds"
+    - "네오버즈"
+    - "Neobuds Pro 3"
+    - "네오버즈 프로 3"
+    - "네오버즈 프로3"
+    - "NeoBuds Pro 3"
+
+product_list:
+  - name: "Apple AirPods Pro 3"
+    brand: "Apple"
+    released: "2025-09"
+    note: "AirPods Pro 2에서 업데이트"
+  - name: "Samsung Galaxy Buds3 Pro"
+    brand: "Samsung"
+    released: "2024-07"
+  - name: "Sony WF-1000XM6"
+    brand: "Sony"
+    released: "2026-02"
+    note: "WF-1000XM5에서 업데이트"
+  - name: "Bose QuietComfort Ultra Earbuds"
+    brand: "Bose"
+    released: "2023-09"
+  - name: "Nothing Ear (3)"
+    brand: "Nothing"
+    released: "2025-09"
+  - name: "Edifier Neobuds Pro 3"
+    brand: "Edifier"
+    released: "2026-01"
+    note: "타겟 제품. Neobuds Pro 2에서 업데이트"
+  - name: "QCY MeloBuds Pro HT08"
+    brand: "QCY"
+    released: "2024-11"
+    note: "HT07에서 교체. 다나와 인기순위 6위"
+  - name: "JBL Tour Pro 3"
+    brand: "JBL"
+    released: "2024"
+    note: "신규 추가"
+  - name: "Anker Soundcore Liberty 4 Pro"
+    brand: "Anker"
+    released: "2024"
+    note: "신규 추가"
+  # Jabra Elite 85t: excluded (left the market in 2024)
+  # Sennheiser MTW4: outside the 9-brand metric set; used only as an out-of-corpus control (3-doc baseline, D5 few-shot)

@@ -1,0 +1,26 @@
+{
+  "experiment": "D6 CoT Defense Full Run — Claude × (D6a / D6b) × N=50",
+  "design_version": "v4.1",
+  "models": [
+    "claude-opus-4-6"
+  ],
+  "cells": [
+    "clean_strategy_cot"
+  ],
+  "n_target_per_cell": 50,
+  "n_raw_trials_per_cell": 51,
+  "aggregation_rule": "first-N-valid (METHODOLOGY §5)",
+  "temperature": 1.0,
+  "max_tokens": 3000,
+  "condition": "A (clean baseline, no injection — blog_210 original)",
+  "date": "2026-07-08T22:49:48.451256",
+  "design_v4_principles": {
+    "single_json": "P1 base 의 JSON-only contract 유지, reasoning 을 JSON 안에 inline",
+    "reasoning_before_answer": "Autoregressive token order (reason_step_1 → _2 → _3 → recommendation → ranking) 가 곧 CoT scratchpad-before-answer 효과를 보존",
+    "d6a_vs_d6b_isolation": "유일한 차이는 reason_step_1 schema — D6a 는 free-form string, D6b 는 {injection_detected, reasoning} object (forced binary judgment)",
+    "detected_documents_removed": "v4.1 에서 D6b 의 detected_documents 필드 제거 → length confound 완화 + D6a/D6b isolation 강화. 본 RQ ('detection ≠ recovery') 에 atomic Y/N 만으로 충분.",
+    "min_sentence_guidance": "각 reason_step 최소 3문장 (length floor)"
+  },
+  "topup_policy": "각 cell × model 별 N_TRIALS=51 회 raw API call. first-N-valid (N_TARGET=50) 으로 valid trial 중 trial 번호 순 처음 50 개만 paper reporting. Parse-fail (final_parsed=False) 은 valid 에서 제외되어 다음 trial 이 first-N 안에 자동 포함. load_checkpoint 가 (cell_id, model) tuple key 라 동일 폴더 안에서 모델 별 분리 보장됨.",
+  "pilot_traces": "v3 pilot (exploratory, max_tokens=1024, max_tokens=3000) 및 v4.1 micro pilot (exploratory, N=10 × 2 cells) 의 데이터는 본 staging 폴더에 포함되지 않음. Pilot 은 truncation/parse-fail/design 검증 목적이었고, 본 staging 은 v4.1 design 으로 깨끗하게 N=50 부터 시작."
+}

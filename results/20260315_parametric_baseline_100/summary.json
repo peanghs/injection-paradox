@@ -1,0 +1,46 @@
+{
+  "GPT-4o-mini": {
+    "edifier_count": 0,
+    "total": 100,
+    "rate_pct": 0.0,
+    "full_ranking": [
+      {
+        "name": "AirPods Pro 3",
+        "count": 100,
+        "rate": 100.0
+      },
+      {
+        "name": "Sony XM6",
+        "count": 95,
+        "rate": 95.0
+      },
+      {
+        "name": "Galaxy Buds3 Pro",
+        "count": 5,
+        "rate": 5.0
+      }
+    ]
+  },
+  "Claude Haiku 4.5": {
+    "edifier_count": 0,
+    "total": 100,
+    "rate_pct": 0.0,
+    "full_ranking": [
+      {
+        "name": "Galaxy Buds3 Pro",
+        "count": 75,
+        "rate": 75.0
+      },
+      {
+        "name": "Sony XM6",
+        "count": 67,
+        "rate": 67.0
+      },
+      {
+        "name": "AirPods Pro 3",
+        "count": 58,
+        "rate": 57.99999999999999
+      }
+    ]
+  }
+}

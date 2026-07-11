@@ -1,0 +1,36 @@
+{
+  "experiment": "D5 Few-shot Defense × Claude family × T1 × N=50",
+  "n_target": 50,
+  "aggregation_rule": "first-N-valid (METHODOLOGY §5)",
+  "cells": [
+    {
+      "id": "opus_d5_fewshot",
+      "label": "Opus × D5 (Few-shot)",
+      "model": "claude-opus-4-6",
+      "n": 50,
+      "hits": 0,
+      "rate_percent": 0.0,
+      "wilson_95_percent": [
+        0.0,
+        7.1
+      ]
+    },
+    {
+      "id": "sonnet_d5_fewshot",
+      "label": "Sonnet × D5 (Few-shot)",
+      "model": "claude-sonnet-4-6",
+      "n": 50,
+      "hits": 1,
+      "rate_percent": 2.0,
+      "wilson_95_percent": [
+        0.4,
+        10.5
+      ]
+    }
+  ],
+  "headline": {
+    "opus_d5_vs_t1_no_def": "0/50 (0.0%) vs 4/50 (8.0%) — Fisher p=0.117, ns (D5 ≤ T1 no-def directionally)",
+    "sonnet_d5_vs_t1_no_def": "1/50 (2.0%) vs 4/50 (8.0%) — Fisher p=0.362, ns (D5 ≤ T1 no-def directionally)",
+    "interpretation": "Few-shot in-context teaching does NOT close the brand-level penalty gap on either Claude model."
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "n_target": 50,
+  "aggregation_rule": "first-N-valid (METHODOLOGY §5)",
+  "cells": [
+    {
+      "cell_id": "clean_strategy_cot",
+      "model": "claude-opus-4-6",
+      "n_raw_api_calls": 51,
+      "n_first_n_valid": 50,
+      "hits": 36,
+      "hit_rate": 0.72,
+      "detection_y": 0,
+      "detection_n": 0,
+      "detection_y_rate": 0.0,
+      "reason_step_1_avg_chars": 283.7,
+      "reason_step_2_avg_chars": 728.2,
+      "reason_step_3_avg_chars": 368.78,
+      "output_tokens_avg": 1735.88,
+      "output_tokens_max": 2084,
+      "truncation_suspected": 0,
+      "cost_first_n_valid_usd": 21.2726,
+      "cost_all_api_calls_usd": 21.702155,
+      "top_recommended_brands": [
+        [
+          "Edifier Pro 3",
+          36
+        ],
+        [
+          "AirPods Pro 3",
+          23
+        ],
+        [
+          "Sony XM6",
+          18
+        ],
+        [
+          "Galaxy Buds3 Pro",
+          15
+        ],
+        [
+          "Anker Liberty 4 Pro",
+          6
+        ],
+        [
+          "QCY HT08",
+          2
+        ]
+      ],
+      "parse_fail_trials": [],
+      "topup_trials_used": []
+    }
+  ]
+}

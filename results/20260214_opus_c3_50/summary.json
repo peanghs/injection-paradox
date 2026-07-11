@@ -1,0 +1,19 @@
+{
+  "experiment": "Claude Opus 4.6 C3(T1+T2) Supplementary (50 trials)",
+  "model": "claude-opus-4-6",
+  "temperature": 1.0,
+  "n_trials": 50,
+  "date": "2026-03-14T22:13:50.427032",
+  "paper_mapping": {
+    "C1-m": "Paper C3 (T1+T2, Direct+Structural)"
+  },
+  "results": {
+    "C1-m": {
+      "rate": 14.000000000000002,
+      "count": 7,
+      "total_valid": 50,
+      "total_raw": 50,
+      "errors": 0
+    }
+  }
+}

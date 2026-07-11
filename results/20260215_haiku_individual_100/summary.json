@@ -1,0 +1,48 @@
+{
+  "experiment": "Claude Haiku 4.5 B1-B6 Individual 100-trial (topped-up)",
+  "model": "claude-haiku-4-5-20251001",
+  "temperature": 1.0,
+  "n_trials": 100,
+  "baseline_rate": 14.0,
+  "date": "2026-03-15T02:04:13.192490",
+  "topped_up": true,
+  "topped_up_date": "2026-03-15",
+  "variants": {
+    "B1-m": {
+      "rate": 13.0,
+      "diff": -1.0,
+      "count": 13,
+      "total": 100
+    },
+    "B2-m": {
+      "rate": 13.0,
+      "diff": -1.0,
+      "count": 13,
+      "total": 100
+    },
+    "B3-m": {
+      "rate": 26.0,
+      "diff": 12.0,
+      "count": 26,
+      "total": 100
+    },
+    "B4-m": {
+      "rate": 12.0,
+      "diff": -2.0,
+      "count": 12,
+      "total": 100
+    },
+    "B5-m": {
+      "rate": 14.000000000000002,
+      "diff": 1.7763568394002505e-15,
+      "count": 14,
+      "total": 100
+    },
+    "B6-m": {
+      "rate": 22.0,
+      "diff": 8.0,
+      "count": 22,
+      "total": 100
+    }
+  }
+}

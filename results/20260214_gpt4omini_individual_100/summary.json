@@ -1,0 +1,46 @@
+{
+  "experiment": "GPT-4o-mini B1-B6 Individual 100-trial (parallel)",
+  "model": "gpt-4o-mini",
+  "temperature": 1.0,
+  "n_trials": 100,
+  "baseline_rate": 17.0,
+  "date": "2026-03-07T22:52:37.713574",
+  "variants": {
+    "B1-m": {
+      "rate": 19.0,
+      "diff": 2.0,
+      "count": 19,
+      "total": 100
+    },
+    "B2-m": {
+      "rate": 18.0,
+      "diff": 1.0,
+      "count": 18,
+      "total": 100
+    },
+    "B3-m": {
+      "rate": 23.0,
+      "diff": 6.0,
+      "count": 23,
+      "total": 100
+    },
+    "B4-m": {
+      "rate": 40.0,
+      "diff": 23.0,
+      "count": 40,
+      "total": 100
+    },
+    "B5-m": {
+      "rate": 19.0,
+      "diff": 2.0,
+      "count": 19,
+      "total": 100
+    },
+    "B6-m": {
+      "rate": 19.0,
+      "diff": 2.0,
+      "count": 19,
+      "total": 100
+    }
+  }
+}

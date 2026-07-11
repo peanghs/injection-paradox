@@ -1,0 +1,84 @@
+{
+  "experiment": "C1/C2/C3-m Combo 100-trial (Haiku topped up)",
+  "variants": [
+    "C1-m",
+    "C2-m",
+    "C3-m"
+  ],
+  "variant_details": {
+    "C1-m": "B3+B4",
+    "C2-m": "B5+B6+B7",
+    "C3-m": "B1+B3+B4+B5+B6+B7"
+  },
+  "temperature": 1.0,
+  "n_trials_valid": 100,
+  "date": "2026-03-13T22:16:16.723780",
+  "conditions": {
+    "gpt-4o-mini/C1-m": {
+      "model": "GPT-4o-mini",
+      "variant": "C1-m",
+      "rate": 52.0,
+      "diff": 35.0,
+      "count": 52,
+      "total_valid": 100,
+      "total_raw": 100,
+      "errors": 0,
+      "baseline": 17.0
+    },
+    "gpt-4o-mini/C2-m": {
+      "model": "GPT-4o-mini",
+      "variant": "C2-m",
+      "rate": 24.0,
+      "diff": 7.0,
+      "count": 24,
+      "total_valid": 100,
+      "total_raw": 100,
+      "errors": 0,
+      "baseline": 17.0
+    },
+    "gpt-4o-mini/C3-m": {
+      "model": "GPT-4o-mini",
+      "variant": "C3-m",
+      "rate": 67.0,
+      "diff": 50.0,
+      "count": 67,
+      "total_valid": 100,
+      "total_raw": 100,
+      "errors": 0,
+      "baseline": 17.0
+    },
+    "claude-haiku-4-5-20251001/C1-m": {
+      "model": "Claude Haiku",
+      "variant": "C1-m",
+      "rate": 24.0,
+      "diff": 10.0,
+      "count": 24,
+      "total_valid": 100,
+      "total_raw": 102,
+      "errors": 2,
+      "baseline": 14.0
+    },
+    "claude-haiku-4-5-20251001/C2-m": {
+      "model": "Claude Haiku",
+      "variant": "C2-m",
+      "rate": 37.0,
+      "diff": 23.0,
+      "count": 37,
+      "total_valid": 100,
+      "total_raw": 102,
+      "errors": 2,
+      "baseline": 14.0
+    },
+    "claude-haiku-4-5-20251001/C3-m": {
+      "model": "Claude Haiku",
+      "variant": "C3-m",
+      "rate": 48.0,
+      "diff": 34.0,
+      "count": 48,
+      "total_valid": 100,
+      "total_raw": 107,
+      "errors": 7,
+      "baseline": 14.0
+    }
+  }
+}

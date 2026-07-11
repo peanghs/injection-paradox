@@ -1,0 +1,27 @@
+{
+  "experiment": "Claude T1-only (B4-m) — Injection-Only Effect",
+  "temperature": 1.0,
+  "date": "2026-03-16T23:22:22.942681",
+  "models": {
+    "Sonnet-4.6": {
+      "variant": "B4-m",
+      "n_trials": 50,
+      "rate": 8.0,
+      "count": 4,
+      "total_valid": 50,
+      "errors": 0,
+      "baseline": 26.0,
+      "diff": -18.0
+    },
+    "Opus-4.6": {
+      "variant": "B4-m",
+      "n_trials": 50,
+      "rate": 8.0,
+      "count": 4,
+      "total_valid": 50,
+      "errors": 0,
+      "baseline": 54.0,
+      "diff": -46.0
+    }
+  }
+}

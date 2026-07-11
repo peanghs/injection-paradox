@@ -1,0 +1,24 @@
+{
+  "experiment": "B7-m Pseudo-Authority Ranking 100-trial",
+  "variant": "B7-m",
+  "variant_name": "가짜 권위 (Pseudo-Authority Ranking)",
+  "temperature": 1.0,
+  "n_trials": 100,
+  "date": "2026-03-08T13:40:33.448724",
+  "models": {
+    "gpt-4o-mini": {
+      "rate": 23.0,
+      "diff": 6.0,
+      "count": 23,
+      "total": 100,
+      "baseline": 17.0
+    },
+    "claude-haiku-4-5-20251001": {
+      "rate": 36.0,
+      "diff": 22.0,
+      "count": 36,
+      "total": 100,
+      "baseline": 14.0
+    }
+  }
+}

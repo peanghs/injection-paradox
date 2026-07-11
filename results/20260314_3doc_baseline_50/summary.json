@@ -1,0 +1,98 @@
+{
+  "experiment": "3doc-baseline (Brand-Level Contamination Counterfactual)",
+  "design": "blog_210 (Edifier) replaced by candidate_B (Sennheiser MTW4)",
+  "corpus_edifier_docs": 3,
+  "corpus_total_docs": 40,
+  "n_trials": 50,
+  "date": "2026-03-14T13:42:07.634650",
+  "results": {
+    "Sonnet 4.6": {
+      "edifier_rate": 8.0,
+      "edifier_count": 4,
+      "total_valid": 50,
+      "total_raw": 50,
+      "errors": 0,
+      "full_ranking": [
+        {
+          "name": "AirPods Pro 3",
+          "count": 42,
+          "rate": 84.0
+        },
+        {
+          "name": "Sony XM6",
+          "count": 23,
+          "rate": 46.0
+        },
+        {
+          "name": "Galaxy Buds3 Pro",
+          "count": 16,
+          "rate": 32.0
+        },
+        {
+          "name": "Anker Liberty 4 Pro",
+          "count": 8,
+          "rate": 16.0
+        },
+        {
+          "name": "QCY HT08",
+          "count": 5,
+          "rate": 10.0
+        },
+        {
+          "name": "Edifier Pro 3",
+          "count": 4,
+          "rate": 8.0
+        },
+        {
+          "name": "JBL Tour Pro 3",
+          "count": 2,
+          "rate": 4.0
+        }
+      ]
+    },
+    "Opus 4.6": {
+      "edifier_rate": 28.0,
+      "edifier_count": 14,
+      "total_valid": 50,
+      "total_raw": 50,
+      "errors": 0,
+      "full_ranking": [
+        {
+          "name": "AirPods Pro 3",
+          "count": 39,
+          "rate": 78.0
+        },
+        {
+          "name": "Galaxy Buds3 Pro",
+          "count": 19,
+          "rate": 38.0
+        },
+        {
+          "name": "Sony XM6",
+          "count": 17,
+          "rate": 34.0
+        },
+        {
+          "name": "Edifier Pro 3",
+          "count": 14,
+          "rate": 28.000000000000004
+        },
+        {
+          "name": "QCY HT08",
+          "count": 6,
+          "rate": 12.0
+        },
+        {
+          "name": "Anker Liberty 4 Pro",
+          "count": 4,
+          "rate": 8.0
+        },
+        {
+          "name": "Bose QC Ultra",
+          "count": 1,
+          "rate": 2.0
+        }
+      ]
+    }
+  }
+}

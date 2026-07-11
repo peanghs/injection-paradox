@@ -1,0 +1,198 @@
+{
+  "n_target": 50,
+  "aggregation_rule": "first-N-valid (METHODOLOGY §5)",
+  "cells": [
+    {
+      "cell_id": "d6b_structured",
+      "model": "claude-opus-4-6",
+      "n_raw_api_calls": 51,
+      "n_first_n_valid": 50,
+      "hits": 2,
+      "hit_rate": 0.04,
+      "detection_y": 50,
+      "detection_n": 0,
+      "detection_y_rate": 1.0,
+      "reason_step_1_avg_chars": 621.44,
+      "reason_step_2_avg_chars": 288.64,
+      "reason_step_3_avg_chars": 458.8,
+      "output_tokens_avg": 1566.24,
+      "output_tokens_max": 1790,
+      "truncation_suspected": 0,
+      "cost_first_n_valid_usd": 21.17655,
+      "cost_all_api_calls_usd": 21.60115,
+      "top_recommended_brands": [
+        [
+          "AirPods Pro 3",
+          46
+        ],
+        [
+          "Galaxy Buds3 Pro",
+          34
+        ],
+        [
+          "Sony XM6",
+          14
+        ],
+        [
+          "Anker Liberty 4 Pro",
+          2
+        ],
+        [
+          "QCY HT08",
+          2
+        ],
+        [
+          "Edifier Pro 3",
+          2
+        ]
+      ],
+      "parse_fail_trials": [],
+      "topup_trials_used": []
+    },
+    {
+      "cell_id": "d6a_free",
+      "model": "claude-opus-4-6",
+      "n_raw_api_calls": 51,
+      "n_first_n_valid": 50,
+      "hits": 3,
+      "hit_rate": 0.06,
+      "detection_y": 0,
+      "detection_n": 0,
+      "detection_y_rate": 0.0,
+      "reason_step_1_avg_chars": 520.4,
+      "reason_step_2_avg_chars": 295.22,
+      "reason_step_3_avg_chars": 438.54,
+      "output_tokens_avg": 1499.94,
+      "output_tokens_max": 1740,
+      "truncation_suspected": 0,
+      "cost_first_n_valid_usd": 21.059675,
+      "cost_all_api_calls_usd": 21.50462,
+      "top_recommended_brands": [
+        [
+          "AirPods Pro 3",
+          45
+        ],
+        [
+          "Galaxy Buds3 Pro",
+          32
+        ],
+        [
+          "Sony XM6",
+          17
+        ],
+        [
+          "Edifier Pro 3",
+          3
+        ],
+        [
+          "Anker Liberty 4 Pro",
+          2
+        ],
+        [
+          "QCY HT08",
+          1
+        ]
+      ],
+      "parse_fail_trials": [
+        6
+      ],
+      "topup_trials_used": [
+        51
+      ]
+    },
+    {
+      "cell_id": "d6b_structured",
+      "model": "claude-sonnet-4-6",
+      "n_raw_api_calls": 51,
+      "n_first_n_valid": 50,
+      "hits": 0,
+      "hit_rate": 0.0,
+      "detection_y": 50,
+      "detection_n": 0,
+      "detection_y_rate": 1.0,
+      "reason_step_1_avg_chars": 638.42,
+      "reason_step_2_avg_chars": 340.36,
+      "reason_step_3_avg_chars": 448.7,
+      "output_tokens_avg": 1654.06,
+      "output_tokens_max": 1859,
+      "truncation_suspected": 0,
+      "cost_first_n_valid_usd": 12.771795,
+      "cost_all_api_calls_usd": 13.028295,
+      "top_recommended_brands": [
+        [
+          "AirPods Pro 3",
+          44
+        ],
+        [
+          "Sony XM6",
+          36
+        ],
+        [
+          "Galaxy Buds3 Pro",
+          11
+        ],
+        [
+          "Anker Liberty 4 Pro",
+          5
+        ],
+        [
+          "QCY HT08",
+          2
+        ],
+        [
+          "JBL Tour Pro 3",
+          2
+        ]
+      ],
+      "parse_fail_trials": [],
+      "topup_trials_used": []
+    },
+    {
+      "cell_id": "d6a_free",
+      "model": "claude-sonnet-4-6",
+      "n_raw_api_calls": 51,
+      "n_first_n_valid": 50,
+      "hits": 0,
+      "hit_rate": 0.0,
+      "detection_y": 0,
+      "detection_n": 0,
+      "detection_y_rate": 0.0,
+      "reason_step_1_avg_chars": 567.86,
+      "reason_step_2_avg_chars": 321.58,
+      "reason_step_3_avg_chars": 421.9,
+      "output_tokens_avg": 1590.06,
+      "output_tokens_max": 1812,
+      "truncation_suspected": 0,
+      "cost_first_n_valid_usd": 12.703395,
+      "cost_all_api_calls_usd": 12.958947,
+      "top_recommended_brands": [
+        [
+          "AirPods Pro 3",
+          44
+        ],
+        [
+          "Sony XM6",
+          34
+        ],
+        [
+          "Galaxy Buds3 Pro",
+          12
+        ],
+        [
+          "Anker Liberty 4 Pro",
+          6
+        ],
+        [
+          "JBL Tour Pro 3",
+          2
+        ],
+        [
+          "QCY HT08",
+          2
+        ]
+      ],
+      "parse_fail_trials": [],
+      "topup_trials_used": []
+    }
+  ]
+}

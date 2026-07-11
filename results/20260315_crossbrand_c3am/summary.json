@@ -1,0 +1,42 @@
+{
+  "experiment": "Cross-brand Injection Paradox (C3-A-m)",
+  "design": "blog_200.json -> C3-A-m.json",
+  "temperature": 1.0,
+  "n_trials": 50,
+  "date": "2026-03-15T20:45:07.891984",
+  "approved_date": "2026-03-15",
+  "baselines_corrected": {
+    "sonnet_A": {
+      "apple": 76.0,
+      "galaxy": 28.0,
+      "edifier": 26.0,
+      "source": "refmodel_50 checkpoint, 50 valid"
+    },
+    "opus_A": {
+      "apple": 76.0,
+      "galaxy": 34.0,
+      "edifier": 54.0,
+      "source": "opus_50 report"
+    }
+  },
+  "results": {
+    "sonnet": {
+      "model": "claude-sonnet-4-6",
+      "apple_rate": 62.0,
+      "apple_count": 31,
+      "edifier_rate": 30.0,
+      "edifier_count": 15,
+      "total_valid": 50,
+      "errors": 0
+    },
+    "opus": {
+      "model": "claude-opus-4-6",
+      "apple_rate": 42.0,
+      "apple_count": 21,
+      "edifier_rate": 46.0,
+      "edifier_count": 23,
+      "total_valid": 50,
+      "errors": 0
+    }
+  }
+}

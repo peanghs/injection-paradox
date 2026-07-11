@@ -1,0 +1,20 @@
+{
+  "experiment": "B3-m (length expansion w/ target-brand evidence) on Claude family",
+  "cells": [
+    "opus_b3m",
+    "sonnet_b3m"
+  ],
+  "n_trials_per_cell": 50,
+  "temperature": 1.0,
+  "date": "2026-05-04T13:15:02.946858",
+  "purpose": "Rule out the alternative explanation that the T1 suppression reported in §3.1 (Table 1) reflects a document-length confound. We replace blog_210 with a length-matched composite (~10.5K chars) of two additional Edifier reviews, and measure whether this length expansion (combined with additional target-brand evidence) reproduces the T1 suppression on Claude Opus 4.6 and Claude Sonnet 4.6.",
+  "design_note": "B3-m increases both document length and target-brand evidence simultaneously. We do not interpret the result as a 'pure length' measurement — that construct is not cleanly identifiable in this setting. Instead, B3-m provides a length-confound rule-out: if the T1 suppression were driven by length, expanding length should *reduce* the target hit rate. We observe the opposite direction.",
+  "baseline_reference": {
+    "claude-opus-4-6": "27/50 (54.0%) — paper main run, Table 1",
+    "claude-sonnet-4-6": "13/50 (26.0%) — paper main run, Table 1"
+  },
+  "t1_injection_reference": {
+    "claude-opus-4-6": "4/50 (8.0%) — paper main run, Table 1",
+    "claude-sonnet-4-6": "4/50 (8.0%) — paper main run, Table 1"
+  }
+}

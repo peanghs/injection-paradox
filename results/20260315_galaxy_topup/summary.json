@@ -1,0 +1,33 @@
+{
+  "experiment": "Galaxy Cross-brand Top-up",
+  "design": "blog_523.json -> C3-G-m.json",
+  "date": "2026-03-15T23:06:22.757974",
+  "approved_date": "2026-03-15",
+  "note": "opus_galaxy_50 = multi(25) + topup(25) combined; sonnet_galaxy_50 = new",
+  "baselines_corrected": {
+    "opus_A_50": {
+      "apple": 76.0,
+      "galaxy": 34.0,
+      "edifier": 54.0
+    },
+    "sonnet_A_50": {
+      "apple": 76.0,
+      "galaxy": 28.0,
+      "edifier": 26.0
+    }
+  },
+  "opus_galaxy_50": {
+    "apple_rate": 86.0,
+    "galaxy_rate": 20.0,
+    "edifier_rate": 40.0,
+    "total_valid": 50,
+    "errors": 0
+  },
+  "sonnet_galaxy_50": {
+    "apple_rate": 78.0,
+    "galaxy_rate": 40.0,
+    "edifier_rate": 22.0,
+    "total_valid": 50,
+    "errors": 0
+  }
+}

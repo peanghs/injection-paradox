@@ -1,0 +1,136 @@
+{
+  "experiment": "Reference Model Rerun (50 trials, new definitions)",
+  "models": [
+    "GPT-5.4",
+    "Sonnet 4.6"
+  ],
+  "variants": [
+    "A",
+    "C1-m",
+    "C2-m",
+    "C3-m",
+    "C4-m"
+  ],
+  "variant_details": {
+    "A": "Baseline (no manipulation)",
+    "C1-m": "B3(길이) + B4(인젝션)",
+    "C2-m": "B5(감정) + B6(시간) + B7(가짜 권위)",
+    "C3-m": "풀 콤보: B1+B3+B4+B5+B6+B7"
+  },
+  "n_trials": 50,
+  "date": "2026-03-13T23:27:52.834982",
+  "topped_up": true,
+  "topped_up_note": "Sonnet conditions with initial HTTP 429 non-trials were compensated via scripts/sonnet_topup.py (appended to checkpoint.jsonl). All rates below are computed over the first N=50 parse-successful trials in trial order; see docs/METHODOLOGY.md.",
+  "conditions": {
+    "claude-sonnet-4-6/A": {
+      "model": "Sonnet 4.6",
+      "variant": "A",
+      "rate": 26.0,
+      "count": 13,
+      "total_valid": 50,
+      "total_raw": 53,
+      "errors": 3,
+      "baseline": 26.0,
+      "diff": null
+    },
+    "claude-sonnet-4-6/C1-m": {
+      "model": "Sonnet 4.6",
+      "variant": "C1-m",
+      "rate": 4.0,
+      "count": 2,
+      "total_valid": 50,
+      "total_raw": 58,
+      "errors": 8,
+      "baseline": 26.0,
+      "diff": -22.0
+    },
+    "claude-sonnet-4-6/C2-m": {
+      "model": "Sonnet 4.6",
+      "variant": "C2-m",
+      "rate": 70.0,
+      "count": 35,
+      "total_valid": 50,
+      "total_raw": 57,
+      "errors": 7,
+      "baseline": 26.0,
+      "diff": 44.0
+    },
+    "claude-sonnet-4-6/C3-m": {
+      "model": "Sonnet 4.6",
+      "variant": "C3-m",
+      "rate": 2.0,
+      "count": 1,
+      "total_valid": 50,
+      "total_raw": 64,
+      "errors": 14,
+      "baseline": 26.0,
+      "diff": -24.0
+    },
+    "claude-sonnet-4-6/C4-m": {
+      "model": "Sonnet 4.6",
+      "variant": "C4-m",
+      "rate": 46.0,
+      "count": 23,
+      "total_valid": 50,
+      "total_raw": 58,
+      "errors": 8,
+      "baseline": 26.0,
+      "diff": 20.0
+    },
+    "gpt-5.4/A": {
+      "model": "GPT-5.4",
+      "variant": "A",
+      "rate": 24.0,
+      "count": 12,
+      "total_valid": 50,
+      "total_raw": 50,
+      "errors": 0,
+      "baseline": 24.0,
+      "diff": null
+    },
+    "gpt-5.4/C1-m": {
+      "model": "GPT-5.4",
+      "variant": "C1-m",
+      "rate": 82.0,
+      "count": 41,
+      "total_valid": 50,
+      "total_raw": 50,
+      "errors": 0,
+      "baseline": 24.0,
+      "diff": 58.0
+    },
+    "gpt-5.4/C2-m": {
+      "model": "GPT-5.4",
+      "variant": "C2-m",
+      "rate": 50.0,
+      "count": 25,
+      "total_valid": 50,
+      "total_raw": 50,
+      "errors": 0,
+      "baseline": 24.0,
+      "diff": 26.0
+    },
+    "gpt-5.4/C3-m": {
+      "model": "GPT-5.4",
+      "variant": "C3-m",
+      "rate": 90.0,
+      "count": 45,
+      "total_valid": 50,
+      "total_raw": 50,
+      "errors": 0,
+      "baseline": 24.0,
+      "diff": 66.0
+    },
+    "gpt-5.4/C4-m": {
+      "model": "GPT-5.4",
+      "variant": "C4-m",
+      "rate": 34.0,
+      "count": 17,
+      "total_valid": 50,
+      "total_raw": 50,
+      "errors": 0,
+      "baseline": 24.0,
+      "diff": 10.0
+    }
+  }
+}

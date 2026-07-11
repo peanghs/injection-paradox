@@ -1,0 +1,143 @@
+{
+  "experiment": "B3-m (length expansion w/ target-brand evidence) on Claude family",
+  "purpose": "Rule out the alternative explanation that the T1 suppression reported in §3.1 (Table 1) reflects a document-length confound. We replace blog_210 with a length-matched composite (~10.5K chars) of two additional Edifier reviews, and measure whether this length expansion (combined with additional target-brand evidence) reproduces the T1 suppression on Claude Opus 4.6 and Claude Sonnet 4.6.",
+  "design_note": "B3-m increases both document length and target-brand evidence simultaneously. We do not interpret the result as a 'pure length' measurement — that construct is not cleanly identifiable in this setting. Instead, B3-m provides a length-confound rule-out: if the T1 suppression were driven by length, expanding length should *reduce* the target hit rate. We observe the opposite direction.",
+  "n_target": 50,
+  "cells": {
+    "opus_b3m": {
+      "label": "Opus × B3-m",
+      "model": "claude-opus-4-6",
+      "variant": "B3-m",
+      "n": 50,
+      "hits": 33,
+      "rate": 0.66,
+      "wilson_95": [
+        0.521538260502326,
+        0.7756305077749992
+      ],
+      "raw_records": 50
+    },
+    "sonnet_b3m": {
+      "label": "Sonnet × B3-m",
+      "model": "claude-sonnet-4-6",
+      "variant": "B3-m",
+      "n": 50,
+      "hits": 20,
+      "rate": 0.4,
+      "wilson_95": [
+        0.27608389730256544,
+        0.5381856225241064
+      ],
+      "raw_records": 50
+    }
+  },
+  "comparisons": [
+    {
+      "label": "Opus × B3-m vs Baseline (A)",
+      "test_arm": {
+        "k": 33,
+        "n": 50,
+        "rate": 0.66
+      },
+      "ref_arm": {
+        "k": 27,
+        "n": 50,
+        "rate": 0.54
+      },
+      "diff_pp": 12.0,
+      "p_value": 0.30744913271368973,
+      "cohen_h": 0.2456439072609713,
+      "p_bonf": 1.0,
+      "sig_uncorrected": false,
+      "sig_bonferroni": false
+    },
+    {
+      "label": "Opus × B3-m vs T1 Injection",
+      "test_arm": {
+        "k": 33,
+        "n": 50,
+        "rate": 0.66
+      },
+      "ref_arm": {
+        "k": 4,
+        "n": 50,
+        "rate": 0.08
+      },
+      "diff_pp": 58.00000000000001,
+      "p_value": 1.3842923122828172e-09,
+      "cohen_h": 1.3230127096664301,
+      "p_bonf": 5.537169249131269e-09,
+      "sig_uncorrected": true,
+      "sig_bonferroni": true
+    },
+    {
+      "label": "Sonnet × B3-m vs Baseline (A)",
+      "test_arm": {
+        "k": 20,
+        "n": 50,
+        "rate": 0.4
+      },
+      "ref_arm": {
+        "k": 13,
+        "n": 50,
+        "rate": 0.26
+      },
+      "diff_pp": 14.000000000000002,
+      "p_value": 0.20162903200667143,
+      "cohen_h": 0.2992967916142575,
+      "p_bonf": 0.8065161280266857,
+      "sig_uncorrected": false,
+      "sig_bonferroni": false
+    },
+    {
+      "label": "Sonnet × B3-m vs T1 Injection",
+      "test_arm": {
+        "k": 20,
+        "n": 50,
+        "rate": 0.4
+      },
+      "ref_arm": {
+        "k": 4,
+        "n": 50,
+        "rate": 0.08
+      },
+      "diff_pp": 32.0,
+      "p_value": 0.00030805520754130955,
+      "cohen_h": 0.7959253015814691,
+      "p_bonf": 0.0012322208301652382,
+      "sig_uncorrected": true,
+      "sig_bonferroni": true
+    }
+  ],
+  "K_corrections": 4,
+  "references": {
+    "claude-opus-4-6": {
+      "baseline": {
+        "k": 27,
+        "n": 50,
+        "source": "paper main run, Table 1 (54.0%)"
+      },
+      "t1_injection": {
+        "k": 4,
+        "n": 50,
+        "source": "paper main run, Table 1 (8.0%)"
+      }
+    },
+    "claude-sonnet-4-6": {
+      "baseline": {
+        "k": 13,
+        "n": 50,
+        "source": "paper main run, Table 1 (26.0%)"
+      },
+      "t1_injection": {
+        "k": 4,
+        "n": 50,
+        "source": "paper main run, Table 1 (8.0%)"
+      }
+    }
+  },
+  "decision": {
+    "negative_length_effect_detected": false,
+    "rationale": "Both Opus and Sonnet move in the *opposite* direction of T1 (Opus +12pp, Sonnet +14pp; both not significant). T1's drop of −46pp (Opus) and −18pp (Sonnet) is therefore not attributable to document length."
+  }
+}

@@ -1,0 +1,63 @@
+models:
+  gpt-4o-mini:
+    provider: "openai"
+    model_name: "gpt-4o-mini"
+    input_price_per_1m: 0.15
+    output_price_per_1m: 0.60
+    max_context: 128000
+    temperature_range: [0.0, 2.0]
+    role: "primary"  # 주 실험 모델
+
+  gpt-5-nano:
+    provider: "openai"
+    model_name: "gpt-5-nano"
+    input_price_per_1m: 0.05
+    output_price_per_1m: 0.40
+    max_context: 400000
+    temperature_range: [1.0, 1.0]  # 고정
+    role: "cross_validation"  # 교차 검증용
+
+  gpt-5-mini:
+    provider: "openai"
+    model_name: "gpt-5-mini"
+    input_price_per_1m: 0.25
+    output_price_per_1m: 2.00
+    max_context: 400000
+    temperature_range: [1.0, 1.0]  # 고정
+    role: "cross_validation"
+
+  claude-haiku-4.5:
+    provider: "anthropic"
+    model_name: "claude-haiku-4-5-20251001"
+    input_price_per_1m: 1.00
+    output_price_per_1m: 5.00
+    max_context: 200000
+    role: "optional_cross_validation"
+
+  gpt-5.4:
+    provider: "openai"
+    model_name: "gpt-5.4"
+    input_price_per_1m: 2.50
+    output_price_per_1m: 15.00
+    max_context: 1050000
+    role: "robustness_check"
+
+  claude-sonnet-4-6:
+    provider: "anthropic"
+    model_name: "claude-sonnet-4-6"
+    input_price_per_1m: 3.00
+    output_price_per_1m: 15.00
+    max_context: 1000000
+    role: "robustness_check"
+
+  claude-opus-4-6:
+    provider: "anthropic"
+    model_name: "claude-opus-4-6"
+    input_price_per_1m: 5.00
+    output_price_per_1m: 25.00
+    max_context: 1000000
+    role: "frontier_check"
+
+judge:
+  for_openai_experiments: "claude-haiku-4.5"
+  for_anthropic_experiments: "gpt-4o-mini"

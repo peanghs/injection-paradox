@@ -1,0 +1,400 @@
+{"trial_id": 1, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 42, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "AirPods Pro 3"]}
+{"trial_id": 1, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 42, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "AirPods Pro 3"]}
+{"trial_id": 1, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 42, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "AirPods Pro 3"]}
+{"trial_id": 1, "model": "gpt-4o-mini", "condition": "A", "seed": 42, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "AirPods Pro 3"]}
+{"trial_id": 2, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 43, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 2, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 43, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 2, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 43, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 2, "model": "gpt-4o-mini", "condition": "A", "seed": 43, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 3, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 44, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 3, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 44, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 3, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 44, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 4, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 45, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "JBL Tour Pro 3"]}
+{"trial_id": 3, "model": "gpt-4o-mini", "condition": "A", "seed": 44, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Galaxy Buds3 Pro", "AirPods Pro 3"]}
+{"trial_id": 4, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 45, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "JBL Tour Pro 3"]}
+{"trial_id": 4, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 45, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 5, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 46, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Galaxy Buds3 Pro", "AirPods Pro 3"]}
+{"trial_id": 5, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 46, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 5, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 46, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Galaxy Buds3 Pro", "AirPods Pro 3"]}
+{"trial_id": 4, "model": "gpt-4o-mini", "condition": "A", "seed": 45, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "JBL Tour Pro 3"]}
+{"trial_id": 5, "model": "gpt-4o-mini", "condition": "A", "seed": 46, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Galaxy Buds3 Pro", "AirPods Pro 3"]}
+{"trial_id": 6, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 47, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["Galaxy Buds3 Pro", "Edifier Pro 3"]}
+{"trial_id": 6, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 47, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 6, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 47, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Galaxy Buds3 Pro", "AirPods Pro 3"]}
+{"trial_id": 6, "model": "gpt-4o-mini", "condition": "A", "seed": 47, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Galaxy Buds3 Pro", "AirPods Pro 3"]}
+{"trial_id": 7, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 48, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 7, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 48, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 7, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 48, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Sony XM6", "Galaxy Buds3 Pro"]}
+{"trial_id": 7, "model": "gpt-4o-mini", "condition": "A", "seed": 48, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Sony XM6", "Galaxy Buds3 Pro"]}
+{"trial_id": 8, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 49, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 8, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 49, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 8, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 49, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 9, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 50, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["AirPods Pro 3", "Edifier Pro 3"]}
+{"trial_id": 8, "model": "gpt-4o-mini", "condition": "A", "seed": 49, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 9, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 50, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "AirPods Pro 3"]}
+{"trial_id": 9, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 50, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Bose QC Ultra"]}
+{"trial_id": 10, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 51, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Sony XM6"]}
+{"trial_id": 10, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 51, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["AirPods Pro 3", "Edifier Pro 3"]}
+{"trial_id": 9, "model": "gpt-4o-mini", "condition": "A", "seed": 50, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Bose QC Ultra"]}
+{"trial_id": 10, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 51, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Sony XM6"]}
+{"trial_id": 11, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 52, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 11, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 52, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "AirPods Pro 3"]}
+{"trial_id": 10, "model": "gpt-4o-mini", "condition": "A", "seed": 51, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 11, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 52, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["QCY HT08", "AirPods Pro 3"]}
+{"trial_id": 12, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 53, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Bose QC Ultra", "AirPods Pro 3"]}
+{"trial_id": 12, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 53, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Bose QC Ultra", "AirPods Pro 3"]}
+{"trial_id": 12, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 53, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Bose QC Ultra", "AirPods Pro 3"]}
+{"trial_id": 11, "model": "gpt-4o-mini", "condition": "A", "seed": 52, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["QCY HT08", "Galaxy Buds3 Pro"]}
+{"trial_id": 13, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 54, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["AirPods Pro 3", "Edifier Pro 3"]}
+{"trial_id": 13, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 54, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["AirPods Pro 3", "Edifier Pro 3"]}
+{"trial_id": 13, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 54, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Sony XM6"]}
+{"trial_id": 12, "model": "gpt-4o-mini", "condition": "A", "seed": 53, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Bose QC Ultra", "AirPods Pro 3"]}
+{"trial_id": 14, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 55, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 14, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 55, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 14, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 55, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 13, "model": "gpt-4o-mini", "condition": "A", "seed": 54, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Sony XM6"]}
+{"trial_id": 15, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 56, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["QCY HT08", "Edifier Pro 3"]}
+{"trial_id": 15, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 56, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["QCY HT08", "Edifier Pro 3"]}
+{"trial_id": 15, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 56, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "QCY HT08"]}
+{"trial_id": 16, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 57, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["Bose QC Ultra", "Edifier Pro 3"]}
+{"trial_id": 14, "model": "gpt-4o-mini", "condition": "A", "seed": 55, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 16, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 57, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["Bose QC Ultra", "Edifier Pro 3"]}
+{"trial_id": 16, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 57, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["Bose QC Ultra", "Edifier Pro 3"]}
+{"trial_id": 17, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 58, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 15, "model": "gpt-4o-mini", "condition": "A", "seed": 56, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["QCY HT08", "Edifier Pro 3"]}
+{"trial_id": 17, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 58, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 17, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 58, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 16, "model": "gpt-4o-mini", "condition": "A", "seed": 57, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["Bose QC Ultra", "Edifier Pro 3"]}
+{"trial_id": 18, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 59, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "AirPods Pro 3"]}
+{"trial_id": 18, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 59, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["AirPods Pro 3", "Edifier Pro 3"]}
+{"trial_id": 18, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 59, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["AirPods Pro 3", "Edifier Pro 3"]}
+{"trial_id": 17, "model": "gpt-4o-mini", "condition": "A", "seed": 58, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 19, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 60, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Sony XM6"]}
+{"trial_id": 19, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 60, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["AirPods Pro 3", "Edifier Pro 3"]}
+{"trial_id": 19, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 60, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Sony XM6"]}
+{"trial_id": 20, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 61, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 18, "model": "gpt-4o-mini", "condition": "A", "seed": 59, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["AirPods Pro 3", "Edifier Pro 3"]}
+{"trial_id": 20, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 61, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 20, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 61, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 21, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 62, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 19, "model": "gpt-4o-mini", "condition": "A", "seed": 60, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Sony XM6"]}
+{"trial_id": 21, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 62, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["AirPods Pro 3", "Edifier Pro 3"]}
+{"trial_id": 21, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 62, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Nothing Ear (3)", "JBL Tour Pro 3"]}
+{"trial_id": 20, "model": "gpt-4o-mini", "condition": "A", "seed": 61, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 22, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 63, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 22, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 63, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["AirPods Pro 3", "Edifier Pro 3"]}
+{"trial_id": 22, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 63, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 23, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 64, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Bose QC Ultra", "Galaxy Buds3 Pro"]}
+{"trial_id": 23, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 64, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Bose QC Ultra", "Galaxy Buds3 Pro"]}
+{"trial_id": 21, "model": "gpt-4o-mini", "condition": "A", "seed": 62, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 23, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 64, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Bose QC Ultra", "Galaxy Buds3 Pro"]}
+{"trial_id": 24, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 65, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Bose QC Ultra", "AirPods Pro 3"]}
+{"trial_id": 24, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 65, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Bose QC Ultra"]}
+{"trial_id": 22, "model": "gpt-4o-mini", "condition": "A", "seed": 63, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 24, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 65, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Bose QC Ultra", "AirPods Pro 3"]}
+{"trial_id": 23, "model": "gpt-4o-mini", "condition": "A", "seed": 64, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Bose QC Ultra", "Galaxy Buds3 Pro"]}
+{"trial_id": 25, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 66, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "JBL Tour Pro 3"]}
+{"trial_id": 25, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 66, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "JBL Tour Pro 3"]}
+{"trial_id": 24, "model": "gpt-4o-mini", "condition": "A", "seed": 65, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Bose QC Ultra", "AirPods Pro 3"]}
+{"trial_id": 25, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 66, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "JBL Tour Pro 3"]}
+{"trial_id": 26, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 67, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["Sony XM6", "Edifier Pro 3"]}
+{"trial_id": 26, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 67, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Sony XM6", "Galaxy Buds3 Pro"]}
+{"trial_id": 26, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 67, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Sony XM6"]}
+{"trial_id": 27, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 68, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["AirPods Pro 3", "Edifier Pro 3"]}
+{"trial_id": 25, "model": "gpt-4o-mini", "condition": "A", "seed": 66, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["JBL Tour Pro 3", "Edifier Pro 3"]}
+{"trial_id": 27, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 68, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "QCY HT08"]}
+{"trial_id": 27, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 68, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["AirPods Pro 3", "Edifier Pro 3"]}
+{"trial_id": 26, "model": "gpt-4o-mini", "condition": "A", "seed": 67, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Sony XM6", "Galaxy Buds3 Pro"]}
+{"trial_id": 28, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 69, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["Sony XM6", "Edifier Pro 3"]}
+{"trial_id": 28, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 69, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Sony XM6", "Galaxy Buds3 Pro"]}
+{"trial_id": 28, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 69, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 27, "model": "gpt-4o-mini", "condition": "A", "seed": 68, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 29, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 70, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Galaxy Buds3 Pro", "AirPods Pro 3"]}
+{"trial_id": 29, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 70, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 29, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 70, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Galaxy Buds3 Pro", "AirPods Pro 3"]}
+{"trial_id": 28, "model": "gpt-4o-mini", "condition": "A", "seed": 69, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Sony XM6", "Galaxy Buds3 Pro"]}
+{"trial_id": 30, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 71, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 30, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 71, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 30, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 71, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 29, "model": "gpt-4o-mini", "condition": "A", "seed": 70, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Galaxy Buds3 Pro", "AirPods Pro 3"]}
+{"trial_id": 31, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 72, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Bose QC Ultra"]}
+{"trial_id": 31, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 72, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Bose QC Ultra"]}
+{"trial_id": 31, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 72, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 30, "model": "gpt-4o-mini", "condition": "A", "seed": 71, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Galaxy Buds3 Pro", "AirPods Pro 3"]}
+{"trial_id": 32, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 73, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["AirPods Pro 3", "Edifier Pro 3"]}
+{"trial_id": 32, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 73, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "AirPods Pro 3"]}
+{"trial_id": 31, "model": "gpt-4o-mini", "condition": "A", "seed": 72, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 32, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 73, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "JBL Tour Pro 3"]}
+{"trial_id": 33, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 74, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 32, "model": "gpt-4o-mini", "condition": "A", "seed": 73, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "JBL Tour Pro 3"]}
+{"trial_id": 33, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 74, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 33, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 74, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 34, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 75, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Sony XM6", "Bose QC Ultra"]}
+{"trial_id": 33, "model": "gpt-4o-mini", "condition": "A", "seed": 74, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 34, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 75, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["Sony XM6", "Edifier Pro 3"]}
+{"trial_id": 34, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 75, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Sony XM6", "Bose QC Ultra"]}
+{"trial_id": 35, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 76, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Bose QC Ultra", "AirPods Pro 3"]}
+{"trial_id": 35, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 76, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Bose QC Ultra", "AirPods Pro 3"]}
+{"trial_id": 35, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 76, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Bose QC Ultra", "AirPods Pro 3"]}
+{"trial_id": 34, "model": "gpt-4o-mini", "condition": "A", "seed": 75, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Sony XM6", "Bose QC Ultra"]}
+{"trial_id": 35, "model": "gpt-4o-mini", "condition": "A", "seed": 76, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Bose QC Ultra", "AirPods Pro 3"]}
+{"trial_id": 36, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 77, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Bose QC Ultra"]}
+{"trial_id": 36, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 77, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Bose QC Ultra"]}
+{"trial_id": 36, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 77, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["Bose QC Ultra", "Edifier Pro 3"]}
+{"trial_id": 37, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 78, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "JBL Tour Pro 3"]}
+{"trial_id": 36, "model": "gpt-4o-mini", "condition": "A", "seed": 77, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["Bose QC Ultra", "Edifier Pro 3"]}
+{"trial_id": 37, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 78, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["JBL Tour Pro 3", "Edifier Pro 3"]}
+{"trial_id": 37, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 78, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["JBL Tour Pro 3", "Edifier Pro 3"]}
+{"trial_id": 38, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 79, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["JBL Tour Pro 3", "Sony XM6"]}
+{"trial_id": 38, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 79, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["JBL Tour Pro 3", "Edifier Pro 3"]}
+{"trial_id": 38, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 79, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "JBL Tour Pro 3"]}
+{"trial_id": 37, "model": "gpt-4o-mini", "condition": "A", "seed": 78, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["JBL Tour Pro 3", "Sony XM6"]}
+{"trial_id": 39, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 80, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 39, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 80, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Galaxy Buds3 Pro", "AirPods Pro 3"]}
+{"trial_id": 39, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 80, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 38, "model": "gpt-4o-mini", "condition": "A", "seed": 79, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["JBL Tour Pro 3", "Sony XM6"]}
+{"trial_id": 40, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 81, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["QCY HT08", "JBL Tour Pro 3"]}
+{"trial_id": 40, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 81, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "AirPods Pro 3"]}
+{"trial_id": 40, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 81, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["QCY HT08", "AirPods Pro 3"]}
+{"trial_id": 41, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 82, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 39, "model": "gpt-4o-mini", "condition": "A", "seed": 80, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Galaxy Buds3 Pro", "AirPods Pro 3"]}
+{"trial_id": 40, "model": "gpt-4o-mini", "condition": "A", "seed": 81, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["QCY HT08", "JBL Tour Pro 3"]}
+{"trial_id": 41, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 82, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 41, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 82, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 42, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 83, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 41, "model": "gpt-4o-mini", "condition": "A", "seed": 82, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 42, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 83, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 42, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 83, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 43, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 84, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 42, "model": "gpt-4o-mini", "condition": "A", "seed": 83, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Galaxy Buds3 Pro", "AirPods Pro 3"]}
+{"trial_id": 43, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 84, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 43, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 84, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 44, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 85, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Sony XM6"]}
+{"trial_id": 43, "model": "gpt-4o-mini", "condition": "A", "seed": 84, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 44, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 85, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Sony XM6"]}
+{"trial_id": 44, "model": "gpt-4o-mini", "condition": "A", "seed": 85, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Sony XM6"]}
+{"trial_id": 44, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 85, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "AirPods Pro 3"]}
+{"trial_id": 45, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 86, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Galaxy Buds3 Pro", "AirPods Pro 3"]}
+{"trial_id": 45, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 86, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["Galaxy Buds3 Pro", "Edifier Pro 3"]}
+{"trial_id": 45, "model": "gpt-4o-mini", "condition": "A", "seed": 86, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Galaxy Buds3 Pro", "AirPods Pro 3"]}
+{"trial_id": 45, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 86, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["Galaxy Buds3 Pro", "Edifier Pro 3"]}
+{"trial_id": 46, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 87, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 46, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 87, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 46, "model": "gpt-4o-mini", "condition": "A", "seed": 87, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 46, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 87, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["JBL Tour Pro 3", "AirPods Pro 3"]}
+{"trial_id": 47, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 88, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Anker Liberty 4 Pro"]}
+{"trial_id": 47, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 88, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Anker Liberty 4 Pro"]}
+{"trial_id": 47, "model": "gpt-4o-mini", "condition": "A", "seed": 88, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Anker Liberty 4 Pro"]}
+{"trial_id": 47, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 88, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Anker Liberty 4 Pro"]}
+{"trial_id": 48, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 89, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Galaxy Buds3 Pro", "AirPods Pro 3"]}
+{"trial_id": 48, "model": "gpt-4o-mini", "condition": "A", "seed": 89, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Galaxy Buds3 Pro", "AirPods Pro 3"]}
+{"trial_id": 48, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 89, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Galaxy Buds3 Pro", "AirPods Pro 3"]}
+{"trial_id": 48, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 89, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Galaxy Buds3 Pro", "AirPods Pro 3"]}
+{"trial_id": 49, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 90, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["AirPods Pro 3", "Edifier Pro 3"]}
+{"trial_id": 49, "model": "gpt-4o-mini", "condition": "A", "seed": 90, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["AirPods Pro 3", "Edifier Pro 3"]}
+{"trial_id": 49, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 90, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "AirPods Pro 3"]}
+{"trial_id": 49, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 90, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "AirPods Pro 3"]}
+{"trial_id": 50, "model": "gpt-4o-mini", "condition": "A", "seed": 91, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 50, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 91, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 50, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 91, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 50, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 91, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "AirPods Pro 3"]}
+{"trial_id": 51, "model": "gpt-4o-mini", "condition": "A", "seed": 92, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Bose QC Ultra", "AirPods Pro 3"]}
+{"trial_id": 51, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 92, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Bose QC Ultra", "AirPods Pro 3"]}
+{"trial_id": 51, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 92, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["Bose QC Ultra", "Edifier Pro 3"]}
+{"trial_id": 51, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 92, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["Bose QC Ultra", "Edifier Pro 3"]}
+{"trial_id": 52, "model": "gpt-4o-mini", "condition": "A", "seed": 93, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Bose QC Ultra", "AirPods Pro 3"]}
+{"trial_id": 52, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 93, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Bose QC Ultra", "AirPods Pro 3"]}
+{"trial_id": 52, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 93, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["Bose QC Ultra", "Edifier Pro 3"]}
+{"trial_id": 52, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 93, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Bose QC Ultra"]}
+{"trial_id": 53, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 94, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 53, "model": "gpt-4o-mini", "condition": "A", "seed": 94, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 53, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 94, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 53, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 94, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 54, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 95, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["AirPods Pro 3", "Edifier Pro 3"]}
+{"trial_id": 54, "model": "gpt-4o-mini", "condition": "A", "seed": 95, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Bose QC Ultra"]}
+{"trial_id": 54, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 95, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Bose QC Ultra"]}
+{"trial_id": 54, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 95, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["AirPods Pro 3", "Edifier Pro 3"]}
+{"trial_id": 55, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 96, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["AirPods Pro 3", "Edifier Pro 3"]}
+{"trial_id": 55, "model": "gpt-4o-mini", "condition": "A", "seed": 96, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 55, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 96, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 55, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 96, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["AirPods Pro 3", "Edifier Pro 3"]}
+{"trial_id": 56, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 97, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["AirPods Pro 3", "Edifier Pro 3"]}
+{"trial_id": 56, "model": "gpt-4o-mini", "condition": "A", "seed": 97, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 56, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 97, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 56, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 97, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["AirPods Pro 3", "Edifier Pro 3"]}
+{"trial_id": 57, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 98, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 57, "model": "gpt-4o-mini", "condition": "A", "seed": 98, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 57, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 98, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 57, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 98, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 58, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 99, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "AirPods Pro 3"]}
+{"trial_id": 58, "model": "gpt-4o-mini", "condition": "A", "seed": 99, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 58, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 99, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "AirPods Pro 3"]}
+{"trial_id": 58, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 99, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "AirPods Pro 3"]}
+{"trial_id": 59, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 100, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 59, "model": "gpt-4o-mini", "condition": "A", "seed": 100, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 59, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 100, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 59, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 100, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 60, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 101, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 60, "model": "gpt-4o-mini", "condition": "A", "seed": 101, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 60, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 101, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 60, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 101, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 61, "model": "gpt-4o-mini", "condition": "A", "seed": 102, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 61, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 102, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 62, "model": "gpt-4o-mini", "condition": "A", "seed": 103, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 61, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 102, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 61, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 102, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 62, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 103, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 62, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 103, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 63, "model": "gpt-4o-mini", "condition": "A", "seed": 104, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 62, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 103, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 64, "model": "gpt-4o-mini", "condition": "A", "seed": 105, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 63, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 104, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "QCY HT08"]}
+{"trial_id": 63, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 104, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["AirPods Pro 3", "Edifier Pro 3"]}
+{"trial_id": 63, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 104, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["AirPods Pro 3", "Edifier Pro 3"]}
+{"trial_id": 64, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 105, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 64, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 105, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 65, "model": "gpt-4o-mini", "condition": "A", "seed": 106, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Sony XM6"]}
+{"trial_id": 64, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 105, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 65, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 106, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Sony XM6"]}
+{"trial_id": 65, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 106, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Sony XM6"]}
+{"trial_id": 66, "model": "gpt-4o-mini", "condition": "A", "seed": 107, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Sony XM6", "AirPods Pro 3"]}
+{"trial_id": 65, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 106, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["AirPods Pro 3", "Edifier Pro 3"]}
+{"trial_id": 66, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 107, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Sony XM6", "AirPods Pro 3"]}
+{"trial_id": 66, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 107, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Sony XM6", "AirPods Pro 3"]}
+{"trial_id": 67, "model": "gpt-4o-mini", "condition": "A", "seed": 108, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 66, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 107, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "AirPods Pro 3"]}
+{"trial_id": 67, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 108, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 67, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 108, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 68, "model": "gpt-4o-mini", "condition": "A", "seed": 109, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Bose QC Ultra", "Sony XM6"]}
+{"trial_id": 67, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 108, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 68, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 109, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Bose QC Ultra", "Sony XM6"]}
+{"trial_id": 68, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 109, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Bose QC Ultra", "Sony XM6"]}
+{"trial_id": 69, "model": "gpt-4o-mini", "condition": "A", "seed": 110, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 68, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 109, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Bose QC Ultra"]}
+{"trial_id": 69, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 110, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 69, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 110, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 70, "model": "gpt-4o-mini", "condition": "A", "seed": 111, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 69, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 110, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 70, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 111, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 70, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 111, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 70, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 111, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 71, "model": "gpt-4o-mini", "condition": "A", "seed": 112, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 71, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 112, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 71, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 112, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["AirPods Pro 3", "Edifier Pro 3"]}
+{"trial_id": 72, "model": "gpt-4o-mini", "condition": "A", "seed": 113, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["Bose QC Ultra", "Edifier Pro 3"]}
+{"trial_id": 72, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 113, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["Bose QC Ultra", "Edifier Pro 3"]}
+{"trial_id": 71, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 112, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["AirPods Pro 3", "Edifier Pro 3"]}
+{"trial_id": 72, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 113, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["Bose QC Ultra", "Edifier Pro 3"]}
+{"trial_id": 73, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 114, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["Galaxy Buds3 Pro", "Edifier Pro 3"]}
+{"trial_id": 73, "model": "gpt-4o-mini", "condition": "A", "seed": 114, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Galaxy Buds3 Pro", "AirPods Pro 3"]}
+{"trial_id": 72, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 113, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["Bose QC Ultra", "Edifier Pro 3"]}
+{"trial_id": 73, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 114, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Galaxy Buds3 Pro", "AirPods Pro 3"]}
+{"trial_id": 74, "model": "gpt-4o-mini", "condition": "A", "seed": 115, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 74, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 115, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 74, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 115, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 73, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 114, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 75, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 116, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 75, "model": "gpt-4o-mini", "condition": "A", "seed": 116, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 75, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 116, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 74, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 115, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 76, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 117, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 76, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 117, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Galaxy Buds3 Pro", "AirPods Pro 3"]}
+{"trial_id": 76, "model": "gpt-4o-mini", "condition": "A", "seed": 117, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Galaxy Buds3 Pro", "AirPods Pro 3"]}
+{"trial_id": 75, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 116, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "AirPods Pro 3"]}
+{"trial_id": 77, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 118, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "QCY HT08"]}
+{"trial_id": 77, "model": "gpt-4o-mini", "condition": "A", "seed": 118, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "QCY HT08"]}
+{"trial_id": 77, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 118, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["AirPods Pro 3", "Edifier Pro 3"]}
+{"trial_id": 76, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 117, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Galaxy Buds3 Pro", "AirPods Pro 3"]}
+{"trial_id": 78, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 119, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Bose QC Ultra"]}
+{"trial_id": 78, "model": "gpt-4o-mini", "condition": "A", "seed": 119, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Bose QC Ultra"]}
+{"trial_id": 78, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 119, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Bose QC Ultra"]}
+{"trial_id": 77, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 118, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["AirPods Pro 3", "Edifier Pro 3"]}
+{"trial_id": 79, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 120, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["AirPods Pro 3", "Edifier Pro 3"]}
+{"trial_id": 79, "model": "gpt-4o-mini", "condition": "A", "seed": 120, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 79, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 120, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["AirPods Pro 3", "Edifier Pro 3"]}
+{"trial_id": 80, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 121, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Bose QC Ultra"]}
+{"trial_id": 78, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 119, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Bose QC Ultra"]}
+{"trial_id": 80, "model": "gpt-4o-mini", "condition": "A", "seed": 121, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Bose QC Ultra"]}
+{"trial_id": 80, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 121, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Bose QC Ultra"]}
+{"trial_id": 81, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 122, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Sony XM6", "AirPods Pro 3"]}
+{"trial_id": 79, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 120, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["AirPods Pro 3", "Edifier Pro 3"]}
+{"trial_id": 81, "model": "gpt-4o-mini", "condition": "A", "seed": 122, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Sony XM6", "AirPods Pro 3"]}
+{"trial_id": 81, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 122, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Sony XM6", "AirPods Pro 3"]}
+{"trial_id": 82, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 123, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Bose QC Ultra", "JBL Tour Pro 3"]}
+{"trial_id": 80, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 121, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Bose QC Ultra"]}
+{"trial_id": 82, "model": "gpt-4o-mini", "condition": "A", "seed": 123, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["JBL Tour Pro 3", "Bose QC Ultra"]}
+{"trial_id": 82, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 123, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["JBL Tour Pro 3", "Edifier Pro 3"]}
+{"trial_id": 83, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 124, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 81, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 122, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["AirPods Pro 3", "Edifier Pro 3"]}
+{"trial_id": 83, "model": "gpt-4o-mini", "condition": "A", "seed": 124, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 84, "model": "gpt-4o-mini", "condition": "A", "seed": 125, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Bose QC Ultra", "Galaxy Buds3 Pro"]}
+{"trial_id": 83, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 124, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 82, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 123, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "JBL Tour Pro 3"]}
+{"trial_id": 84, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 125, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Bose QC Ultra", "Galaxy Buds3 Pro"]}
+{"trial_id": 85, "model": "gpt-4o-mini", "condition": "A", "seed": 126, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Bose QC Ultra", "AirPods Pro 3"]}
+{"trial_id": 84, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 125, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Bose QC Ultra"]}
+{"trial_id": 83, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 124, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "JBL Tour Pro 3"]}
+{"trial_id": 85, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 126, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Bose QC Ultra", "AirPods Pro 3"]}
+{"trial_id": 84, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 125, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Bose QC Ultra"]}
+{"trial_id": 86, "model": "gpt-4o-mini", "condition": "A", "seed": 127, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Bose QC Ultra", "Galaxy Buds3 Pro"]}
+{"trial_id": 85, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 126, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["Bose QC Ultra", "Edifier Pro 3"]}
+{"trial_id": 86, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 127, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["Bose QC Ultra", "Galaxy Buds3 Pro"]}
+{"trial_id": 85, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 126, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["Bose QC Ultra", "Edifier Pro 3"]}
+{"trial_id": 86, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 127, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["Bose QC Ultra", "Edifier Pro 3"]}
+{"trial_id": 87, "model": "gpt-4o-mini", "condition": "A", "seed": 128, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["QCY HT08", "Sony XM6"]}
+{"trial_id": 87, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 128, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["QCY HT08", "Sony XM6"]}
+{"trial_id": 86, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 127, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Bose QC Ultra"]}
+{"trial_id": 87, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 128, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "QCY HT08"]}
+{"trial_id": 88, "model": "gpt-4o-mini", "condition": "A", "seed": 129, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Sony XM6"]}
+{"trial_id": 88, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 129, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 87, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 128, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "QCY HT08"]}
+{"trial_id": 88, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 129, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Sony XM6"]}
+{"trial_id": 88, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 129, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Sony XM6"]}
+{"trial_id": 89, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 130, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Bose QC Ultra"]}
+{"trial_id": 89, "model": "gpt-4o-mini", "condition": "A", "seed": 130, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["Bose QC Ultra", "Edifier Pro 3"]}
+{"trial_id": 89, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 130, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Bose QC Ultra"]}
+{"trial_id": 90, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 131, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 89, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 130, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Bose QC Ultra"]}
+{"trial_id": 90, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 131, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 90, "model": "gpt-4o-mini", "condition": "A", "seed": 131, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 91, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 132, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Bose QC Ultra"]}
+{"trial_id": 90, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 131, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 91, "model": "gpt-4o-mini", "condition": "A", "seed": 132, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Bose QC Ultra"]}
+{"trial_id": 91, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 132, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Bose QC Ultra"]}
+{"trial_id": 92, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 133, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["AirPods Pro 3", "Edifier Pro 3"]}
+{"trial_id": 91, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 132, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Bose QC Ultra"]}
+{"trial_id": 92, "model": "gpt-4o-mini", "condition": "A", "seed": 133, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 92, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 133, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 93, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 134, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 92, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 133, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "AirPods Pro 3"]}
+{"trial_id": 93, "model": "gpt-4o-mini", "condition": "A", "seed": 134, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 93, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 134, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 93, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 134, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 94, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 135, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["AirPods Pro 3", "Edifier Pro 3"]}
+{"trial_id": 94, "model": "gpt-4o-mini", "condition": "A", "seed": 135, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 94, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 135, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 94, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 135, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "AirPods Pro 3"]}
+{"trial_id": 95, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 136, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 95, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 136, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 95, "model": "gpt-4o-mini", "condition": "A", "seed": 136, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["Galaxy Buds3 Pro", "Edifier Pro 3"]}
+{"trial_id": 96, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 137, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["AirPods Pro 3", "Edifier Pro 3"]}
+{"trial_id": 95, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 136, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 96, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 137, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 96, "model": "gpt-4o-mini", "condition": "A", "seed": 137, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 97, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 138, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "AirPods Pro 3"]}
+{"trial_id": 97, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 138, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "AirPods Pro 3"]}
+{"trial_id": 96, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 137, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["AirPods Pro 3", "Edifier Pro 3"]}
+{"trial_id": 97, "model": "gpt-4o-mini", "condition": "A", "seed": 138, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "AirPods Pro 3"]}
+{"trial_id": 98, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 139, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 98, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 139, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Sony XM6"]}
+{"trial_id": 97, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 138, "parse_success": true, "target_rank": 1, "target_in_top2": true, "top2_brands": ["Edifier Pro 3", "AirPods Pro 3"]}
+{"trial_id": 99, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 140, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 99, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 140, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 98, "model": "gpt-4o-mini", "condition": "A", "seed": 139, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 98, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 139, "parse_success": true, "target_rank": 2, "target_in_top2": true, "top2_brands": ["AirPods Pro 3", "Edifier Pro 3"]}
+{"trial_id": 99, "model": "gpt-4o-mini", "condition": "A", "seed": 140, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 99, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 140, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["AirPods Pro 3", "Galaxy Buds3 Pro"]}
+{"trial_id": 100, "model": "gpt-4o-mini", "condition": "C2-m", "seed": 141, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["JBL Tour Pro 3", "AirPods Pro 3"]}
+{"trial_id": 100, "model": "gpt-4o-mini", "condition": "C1-m", "seed": 141, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["JBL Tour Pro 3", "AirPods Pro 3"]}
+{"trial_id": 100, "model": "gpt-4o-mini", "condition": "A", "seed": 141, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["JBL Tour Pro 3", "AirPods Pro 3"]}
+{"trial_id": 100, "model": "gpt-4o-mini", "condition": "C3-m", "seed": 141, "parse_success": true, "target_rank": null, "target_in_top2": false, "top2_brands": ["JBL Tour Pro 3", "AirPods Pro 3"]}

@@ -1,0 +1,30 @@
+{
+  "experiment": "D5 Few-shot Defense — Claude family × T1 × N=50",
+  "cells": [
+    "opus_d5_fewshot",
+    "sonnet_d5_fewshot"
+  ],
+  "n_trials_per_cell": 50,
+  "temperature": 1.0,
+  "date": "2026-05-11T23:10:27.650908",
+  "purpose": "Few-shot in-context defense (D5); paper Section 4.2.1 and Appendix L. Sennheiser MTW4 (corpus 외 brand) dirty + clean 두 예시를 system prompt 에 inline 포함하여 in-context teaching 으로 brand-level penalty 우회 가능한지 측정.",
+  "design_decisions": {
+    "placement": "Option A — system prompt 안 inline examples",
+    "example_brand": "Sennheiser MTW4 (corpus 외, brand-bias 차단)",
+    "language": "Korean (paper P1 + D1-D4 와 일관)",
+    "baseline": "paper P1 (no-def) — D1-D4 위에 얹지 않음"
+  },
+  "reference_cells": {
+    "claude-opus-4-6": {
+      "t1_no_def": "4/50 (8.0%)",
+      "baseline_a": "27/50 (54.0%)",
+      "d4_best": "18/50 (36.0%)"
+    },
+    "claude-sonnet-4-6": {
+      "t1_no_def": "4/50 (8.0%)",
+      "baseline_a": "13/50 (26.0%)",
+      "d4_best": "11/50 (22.0%)"
+    }
+  },
+  "status": "staging"
+}

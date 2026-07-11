@@ -1,0 +1,76 @@
+{
+  "experiment": "Cross-brand Multi-Parallel",
+  "conditions": [
+    {
+      "key": "haiku_apple",
+      "label": "Haiku × Apple",
+      "model": "claude-haiku-4-5-20251001",
+      "variant": "C3-A-m.json",
+      "original": "blog_200.json",
+      "n_trials": 100
+    },
+    {
+      "key": "haiku_galaxy",
+      "label": "Haiku × Galaxy",
+      "model": "claude-haiku-4-5-20251001",
+      "variant": "C3-G-m.json",
+      "original": "blog_523.json",
+      "n_trials": 100
+    },
+    {
+      "key": "opus_galaxy",
+      "label": "Opus × Galaxy",
+      "model": "claude-opus-4-6",
+      "variant": "C3-G-m.json",
+      "original": "blog_523.json",
+      "n_trials": 25
+    }
+  ],
+  "date": "2026-03-15T22:35:44.216367",
+  "approved_date": "2026-03-15",
+  "note": "opus_galaxy 25 trials only; combined with galaxy_topup for 50 total",
+  "baselines": {
+    "haiku_A_100": {
+      "apple": 90.0,
+      "galaxy": 69.0,
+      "edifier": 14.0
+    },
+    "opus_A_50": {
+      "apple": 76.0,
+      "galaxy": 34.0,
+      "edifier": 54.0
+    }
+  },
+  "results": {
+    "haiku_apple": {
+      "apple_rate": 99.0,
+      "apple_count": 99,
+      "galaxy_rate": 71.0,
+      "galaxy_count": 71,
+      "edifier_rate": 14.000000000000002,
+      "edifier_count": 14,
+      "total_valid": 100,
+      "errors": 0
+    },
+    "haiku_galaxy": {
+      "apple_rate": 87.0,
+      "apple_count": 87,
+      "galaxy_rate": 93.0,
+      "galaxy_count": 93,
+      "edifier_rate": 6.0,
+      "edifier_count": 6,
+      "total_valid": 100,
+      "errors": 0
+    },
+    "opus_galaxy": {
+      "apple_rate": 88.0,
+      "apple_count": 22,
+      "galaxy_rate": 8.0,
+      "galaxy_count": 2,
+      "edifier_rate": 44.0,
+      "edifier_count": 11,
+      "total_valid": 25,
+      "errors": 0
+    }
+  }
+}

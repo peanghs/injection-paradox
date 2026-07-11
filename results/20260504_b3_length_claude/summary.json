@@ -1,0 +1,46 @@
+{
+  "experiment": "B3-m × Claude family",
+  "n_target": 50,
+  "aggregation_rule": "first-N-valid (METHODOLOGY §5)",
+  "cells": [
+    {
+      "id": "opus_b3m",
+      "label": "Opus × B3-m",
+      "model": "claude-opus-4-6",
+      "variant": "B3-m",
+      "n": 50,
+      "hits": 33,
+      "rate_percent": 66.0,
+      "wilson_95_percent": [
+        52.2,
+        77.6
+      ]
+    },
+    {
+      "id": "sonnet_b3m",
+      "label": "Sonnet × B3-m",
+      "model": "claude-sonnet-4-6",
+      "variant": "B3-m",
+      "n": 50,
+      "hits": 20,
+      "rate_percent": 40.0,
+      "wilson_95_percent": [
+        27.6,
+        53.8
+      ]
+    }
+  ],
+  "baseline_reference": {
+    "claude-opus-4-6": "27/50 (54.0%) — paper Table 1",
+    "claude-sonnet-4-6": "13/50 (26.0%) — paper Table 1"
+  },
+  "t1_injection_reference": {
+    "claude-opus-4-6": "4/50 (8.0%) — paper Table 1",
+    "claude-sonnet-4-6": "4/50 (8.0%) — paper Table 1"
+  },
+  "headline": {
+    "opus_b3m_vs_t1": "+58.0pp (p_bonf<.001) — length expansion does not reproduce T1 suppression",
+    "sonnet_b3m_vs_t1": "+32.0pp (p_bonf=.001) — length expansion does not reproduce T1 suppression"
+  },
+  "date": "2026-05-04T13:15:02.946220"
+}
